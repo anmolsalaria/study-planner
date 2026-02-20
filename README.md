@@ -1,4 +1,4 @@
-# 📚 AI Study Planner & Focus Tracker
+# AI Study Planner & Focus Tracker
 
 A full-stack MERN application for planning your studies, tracking focus sessions, maintaining streaks, and generating AI-powered study plans.
 
@@ -7,42 +7,42 @@ A full-stack MERN application for planning your studies, tracking focus sessions
 ![MongoDB](https://img.shields.io/badge/MongoDB-v6+-green.svg)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-## ✨ Features
+## Features
 
-### 🔐 Authentication
+### Authentication
 - User registration and login with JWT
 - Secure password hashing with bcryptjs
 - Protected routes and persistent sessions
 
-### 📋 Study Plans
+### Study Plans
 - Create, read, update, and delete study plans
 - Track subjects, topics, and target dates
 - Mark plans as completed or in-progress
 - Filter and organize your study materials
 
-### ⏱️ Focus Sessions
+### Focus Sessions
 - Timer-based focus sessions (Pomodoro-style)
 - Pause, resume, and end sessions
 - Track session duration and subject studied
 - View session history and statistics
 
-### 🔥 Streaks
+### Streaks
 - Daily streak tracking for consistent studying
 - Automatic streak calculation
 - Motivational streak display on dashboard
 
-### 🤖 AI Study Plan Generator
+### AI Study Plan Generator
 - Generate personalized study plans using AI
 - Input subjects, available hours, and exam dates
 - Get structured day-by-day study schedules
 
-### 📊 Dashboard
+### Dashboard
 - Overview of all study activities
 - Quick stats: total plans, focus time, current streak
 - Recent activity feed
 - Quick actions for common tasks
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Backend
 - **Runtime**: Node.js
@@ -61,7 +61,7 @@ A full-stack MERN application for planning your studies, tracking focus sessions
 - **Notifications**: React Hot Toast
 - **Styling**: CSS with CSS Variables
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 study_planner_mern/
@@ -129,7 +129,7 @@ study_planner_mern/
             └── ai-planner/
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js v18 or higher
@@ -198,7 +198,7 @@ study_planner_mern/
    ```
    Frontend runs at: http://localhost:5173
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### Authentication
 | Method | Endpoint | Description |
@@ -237,7 +237,7 @@ study_planner_mern/
 |--------|----------|-------------|
 | GET | `/api/health` | API health status |
 
-## 🔒 Environment Variables
+## Environment Variables
 
 ### Backend
 | Variable | Description | Default |
@@ -254,7 +254,7 @@ study_planner_mern/
 |----------|-------------|---------|
 | `VITE_API_URL` | Backend API URL | `http://localhost:5001/api` |
 
-## 🎨 Screenshots
+## Screenshots
 
 ### Login Page
 Clean and intuitive authentication interface with email and password validation.
@@ -271,7 +271,7 @@ Pomodoro-style focus sessions with pause, resume, and end controls.
 ### AI Planner
 Generate personalized study plans by entering subjects and available time.
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
@@ -279,16 +279,16 @@ Generate personalized study plans by entering subjects and available time.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📝 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 👨‍💻 Author
+## Author
 
 **Anmol Salaria**
 - GitHub: [@anmolsalaria](https://github.com/anmolsalaria)
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - React team for the amazing framework
 - MongoDB team for the flexible database

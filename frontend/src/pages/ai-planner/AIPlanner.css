@@ -1,0 +1,370 @@
+/* AI Planner Page Styles */
+
+.ai-planner-page {
+  padding: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  border-radius: 1rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.page-header h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 0.5rem;
+}
+
+.page-header p {
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Form Card */
+.planner-form-card {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.form-section {
+  margin-bottom: 1.5rem;
+}
+
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.75rem;
+}
+
+.section-label.inline {
+  margin-bottom: 0;
+}
+
+/* Subjects List */
+.subjects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.subject-input-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.subject-input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+}
+
+.subject-input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.remove-subject-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: #fee2e2;
+  border: none;
+  border-radius: 0.5rem;
+  color: #dc2626;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.remove-subject-btn:hover {
+  background: #fecaca;
+}
+
+.add-subject-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  margin-top: 0.75rem;
+  background: none;
+  border: 2px dashed #d1d5db;
+  border-radius: 0.5rem;
+  color: #6b7280;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+  justify-content: center;
+}
+
+.add-subject-btn:hover {
+  border-color: #6366f1;
+  color: #6366f1;
+}
+
+.error-text {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: #dc2626;
+}
+
+.generate-btn {
+  margin-top: 1rem;
+}
+
+/* Generated Plan */
+.generated-plan {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Plan Overview */
+.plan-overview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 480px) {
+  .plan-overview {
+    grid-template-columns: 1fr;
+  }
+}
+
+.overview-stat {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 0.75rem;
+}
+
+.overview-stat svg {
+  color: #6366f1;
+}
+
+.overview-stat .stat-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.overview-stat .stat-label {
+  display: block;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* Subject Plans */
+.subject-plans {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.subject-plan-card {
+  border-left: 4px solid #6366f1;
+}
+
+.subject-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.subject-header h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.priority-tag {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.subject-stats {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.subject-stat {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+/* Milestones */
+.milestones {
+  margin-bottom: 1.5rem;
+}
+
+.milestones h4,
+.subject-tips h4 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  margin: 0 0 0.75rem;
+}
+
+.milestone-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.milestone-item {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.milestone-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: #eef2ff;
+  border-radius: 50%;
+  color: #6366f1;
+  flex-shrink: 0;
+}
+
+.milestone-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.milestone-phase {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.milestone-desc {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.milestone-date {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+/* Subject Tips */
+.subject-tips ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.subject-tips li {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+/* Recommendations */
+.recommendations-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 1rem;
+}
+
+.recommendations-list {
+  margin: 0 0 1.5rem;
+  padding-left: 1.25rem;
+}
+
+.recommendations-list li {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.pomodoro-suggestion {
+  padding: 1rem;
+  background: #fef3c7;
+  border-radius: 0.75rem;
+}
+
+.pomodoro-suggestion h4 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #92400e;
+  margin: 0 0 0.5rem;
+}
+
+.pomodoro-suggestion p {
+  font-size: 0.875rem;
+  color: #92400e;
+  margin: 0 0 0.75rem;
+}
+
+.pomodoro-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.pomodoro-stats span {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #92400e;
+}
+
+/* Plan Actions */
+.plan-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.disclaimer {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #9ca3af;
+  font-style: italic;
+  margin: 0;
+}
